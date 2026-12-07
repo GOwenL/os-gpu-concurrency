@@ -1,0 +1,14 @@
+615.770 pid=5205 MainThread infer-A mulai di GPU bs=64 attempt=0
+618.215 pid=5205 MainThread infer-A selesai status=ok
+620.529 pid=5205 MainThread infer-A-dup mulai di GPU bs=64 attempt=0
+621.424 pid=5205 MainThread infer-A-dup selesai status=ok
+624.496 pid=5205 MainThread train-1 mulai di GPU bs=64 attempt=0
+627.967 pid=5205 MainThread train-1 selesai status=ok
+630.339 pid=5205 MainThread train-2 mulai di GPU bs=64 attempt=0
+633.857 pid=5205 MainThread train-2 selesai status=ok
+637.068 pid=5205 MainThread infer-B mulai di GPU bs=64 attempt=0
+637.967 pid=5205 MainThread infer-B selesai status=ok
+640.328 pid=5205 MainThread train-3 mulai di GPU bs=64 attempt=0
+643.835 pid=5205 MainThread train-3 selesai status=ok
+646.213 pid=5205 MainThread train-4 mulai di GPU bs=64 attempt=0
+649.753 pid=5205 MainThread train-4 selesai status=ok

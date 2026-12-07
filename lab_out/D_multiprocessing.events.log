@@ -1,0 +1,21 @@
+1012.814 pid=10378 MainThread infer-A-dup mulai di GPU bs=64 attempt=0
+1012.875 pid=10377 MainThread infer-A mulai di GPU bs=64 attempt=0
+1017.889 pid=10378 MainThread infer-A-dup selesai status=ok
+1017.967 pid=10377 MainThread infer-A selesai status=ok
+1021.115 pid=10378 MainThread train-1 mulai di GPU bs=64 attempt=0
+1021.228 pid=10377 MainThread train-2 mulai di GPU bs=64 attempt=0
+1028.458 pid=10378 MainThread train-1 selesai status=ok
+1028.621 pid=10377 MainThread train-2 selesai status=ok
+1031.926 pid=10378 MainThread infer-B mulai di GPU bs=64 attempt=0
+1032.171 pid=10377 MainThread oom-large-batch mulai di GPU bs=4096 attempt=0
+1033.041 pid=10378 MainThread infer-B selesai status=ok
+1033.043 pid=10378 MainThread corrupt-input GAGAL status=failed_invalid_data error=InvalidDataError: 32/32 file tidak terbaca
+1033.353 pid=10377 MainThread oom-large-batch OOM pada bs=4096 -> coba bs=2048
+1033.354 pid=10377 MainThread oom-large-batch mulai di GPU bs=2048 attempt=1
+1034.638 pid=10377 MainThread oom-large-batch OOM pada bs=2048 -> coba bs=1024
+1034.640 pid=10377 MainThread oom-large-batch mulai di GPU bs=1024 attempt=2
+1036.297 pid=10378 MainThread train-3 mulai di GPU bs=64 attempt=0
+1044.206 pid=10378 MainThread train-3 selesai status=ok
+1047.510 pid=10378 MainThread train-4 mulai di GPU bs=64 attempt=0
+1055.290 pid=10377 MainThread oom-large-batch selesai status=recovered_oom
+1055.539 pid=10378 MainThread train-4 selesai status=ok

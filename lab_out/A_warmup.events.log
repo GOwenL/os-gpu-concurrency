@@ -1,0 +1,14 @@
+324.688 pid=1362 MainThread infer-A mulai di GPU bs=64 attempt=0
+332.486 pid=1362 MainThread infer-A selesai status=ok
+335.438 pid=1362 MainThread infer-A-dup mulai di GPU bs=64 attempt=0
+336.264 pid=1362 MainThread infer-A-dup selesai status=ok
+338.563 pid=1362 MainThread train-1 mulai di GPU bs=64 attempt=0
+341.811 pid=1362 MainThread train-1 selesai status=ok
+344.214 pid=1362 MainThread train-2 mulai di GPU bs=64 attempt=0
+347.358 pid=1362 MainThread train-2 selesai status=ok
+349.646 pid=1362 MainThread infer-B mulai di GPU bs=64 attempt=0
+350.489 pid=1362 MainThread infer-B selesai status=ok
+352.791 pid=1362 MainThread train-3 mulai di GPU bs=64 attempt=0
+355.918 pid=1362 MainThread train-3 selesai status=ok
+358.772 pid=1362 MainThread train-4 mulai di GPU bs=64 attempt=0
+362.027 pid=1362 MainThread train-4 selesai status=ok

@@ -1,0 +1,14 @@
+516.100 pid=3869 worker-1 infer-A-dup mulai di GPU bs=64 attempt=0
+516.155 pid=3869 worker-0 infer-A mulai di GPU bs=64 attempt=0
+519.802 pid=3869 worker-2 train-1 mulai di GPU bs=64 attempt=0
+519.803 pid=3869 worker-0 infer-A selesai status=ok
+519.917 pid=3869 worker-1 infer-A-dup selesai status=ok
+523.467 pid=3869 worker-2 train-1 selesai status=ok
+524.910 pid=3869 worker-1 infer-B mulai di GPU bs=64 attempt=0
+525.000 pid=3869 worker-0 train-2 mulai di GPU bs=64 attempt=0
+526.345 pid=3869 worker-1 infer-B selesai status=ok
+528.011 pid=3869 worker-2 train-3 mulai di GPU bs=64 attempt=0
+529.671 pid=3869 worker-0 train-2 selesai status=ok
+531.998 pid=3869 worker-1 train-4 mulai di GPU bs=64 attempt=0
+532.209 pid=3869 worker-2 train-3 selesai status=ok
+535.475 pid=3869 worker-1 train-4 selesai status=ok

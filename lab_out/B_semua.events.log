@@ -1,0 +1,12 @@
+826.966 pid=7986 MainThread infer-A mulai di GPU bs=32 attempt=0
+829.956 pid=7986 MainThread infer-A selesai status=ok
+830.025 pid=7986 MainThread train-1 mulai di GPU bs=32 attempt=0
+831.939 pid=7986 MainThread train-1 selesai status=ok
+831.994 pid=7986 MainThread train-2 mulai di GPU bs=32 attempt=0
+833.637 pid=7986 MainThread train-2 selesai status=ok
+833.680 pid=7986 MainThread infer-B mulai di GPU bs=32 attempt=0
+834.175 pid=7986 MainThread infer-B selesai status=ok
+834.227 pid=7986 MainThread train-3 mulai di GPU bs=32 attempt=0
+835.882 pid=7986 MainThread train-3 selesai status=ok
+835.929 pid=7986 MainThread train-4 mulai di GPU bs=32 attempt=0
+837.599 pid=7986 MainThread train-4 selesai status=ok

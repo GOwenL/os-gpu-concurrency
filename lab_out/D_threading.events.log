@@ -1,0 +1,21 @@
+963.308 pid=9725 worker-0 infer-A mulai di GPU bs=64 attempt=0
+963.320 pid=9725 worker-2 train-1 mulai di GPU bs=64 attempt=0
+966.356 pid=9725 worker-1 infer-A-dup mulai di GPU bs=64 attempt=0
+966.358 pid=9725 worker-0 infer-A selesai status=ok
+968.009 pid=9725 worker-1 infer-A-dup selesai status=ok
+969.841 pid=9725 worker-2 train-1 selesai status=ok
+970.882 pid=9725 worker-0 train-2 mulai di GPU bs=64 attempt=0
+973.431 pid=9725 worker-1 infer-B mulai di GPU bs=64 attempt=0
+974.728 pid=9725 worker-0 train-2 selesai status=ok
+974.735 pid=9725 worker-0 corrupt-input GAGAL status=failed_invalid_data error=InvalidDataError: 32/32 file tidak terbaca
+975.251 pid=9725 worker-1 infer-B selesai status=ok
+976.322 pid=9725 worker-2 oom-large-batch mulai di GPU bs=4096 attempt=0
+977.401 pid=9725 worker-2 oom-large-batch OOM pada bs=4096 -> coba bs=2048
+977.401 pid=9725 worker-2 oom-large-batch mulai di GPU bs=2048 attempt=1
+980.370 pid=9725 worker-0 train-3 mulai di GPU bs=64 attempt=0
+981.705 pid=9725 worker-1 train-4 mulai di GPU bs=64 attempt=0
+981.708 pid=9725 worker-2 oom-large-batch OOM pada bs=2048 -> coba bs=1024
+988.885 pid=9725 worker-2 oom-large-batch mulai di GPU bs=1024 attempt=2
+988.890 pid=9725 worker-0 train-3 selesai status=ok
+990.023 pid=9725 worker-1 train-4 selesai status=ok
+1002.463 pid=9725 worker-2 oom-large-batch selesai status=recovered_oom

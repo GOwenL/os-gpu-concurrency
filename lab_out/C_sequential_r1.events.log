@@ -1,0 +1,12 @@
+912.480 pid=9115 MainThread infer-A mulai di GPU bs=32 attempt=0
+914.702 pid=9115 MainThread infer-A selesai status=ok
+914.755 pid=9115 MainThread train-1 mulai di GPU bs=32 attempt=0
+916.498 pid=9115 MainThread train-1 selesai status=ok
+916.543 pid=9115 MainThread train-2 mulai di GPU bs=32 attempt=0
+918.164 pid=9115 MainThread train-2 selesai status=ok
+918.211 pid=9115 MainThread infer-B mulai di GPU bs=32 attempt=0
+918.711 pid=9115 MainThread infer-B selesai status=ok
+918.756 pid=9115 MainThread train-3 mulai di GPU bs=32 attempt=0
+920.545 pid=9115 MainThread train-3 selesai status=ok
+920.610 pid=9115 MainThread train-4 mulai di GPU bs=32 attempt=0
+922.614 pid=9115 MainThread train-4 selesai status=ok

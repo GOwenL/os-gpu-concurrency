@@ -1,0 +1,12 @@
+879.282 pid=8671 worker-0 infer-A mulai di GPU bs=32 attempt=0
+879.287 pid=8671 worker-1 train-1 mulai di GPU bs=32 attempt=0
+882.886 pid=8671 worker-2 train-2 mulai di GPU bs=32 attempt=0
+882.891 pid=8671 worker-0 infer-A selesai status=ok
+885.007 pid=8671 worker-0 infer-B mulai di GPU bs=32 attempt=0
+885.021 pid=8671 worker-1 train-1 selesai status=ok
+885.805 pid=8671 worker-1 train-3 mulai di GPU bs=32 attempt=0
+885.813 pid=8671 worker-0 infer-B selesai status=ok
+885.950 pid=8671 worker-2 train-2 selesai status=ok
+886.010 pid=8671 worker-0 train-4 mulai di GPU bs=32 attempt=0
+888.601 pid=8671 worker-1 train-3 selesai status=ok
+888.889 pid=8671 worker-0 train-4 selesai status=ok

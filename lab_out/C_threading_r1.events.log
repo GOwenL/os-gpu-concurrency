@@ -1,0 +1,12 @@
+926.442 pid=9304 worker-2 train-2 mulai di GPU bs=32 attempt=0
+926.449 pid=9304 worker-1 train-1 mulai di GPU bs=32 attempt=0
+931.179 pid=9304 worker-0 infer-A mulai di GPU bs=32 attempt=0
+931.190 pid=9304 worker-1 train-1 selesai status=ok
+931.381 pid=9304 worker-2 train-2 selesai status=ok
+931.411 pid=9304 worker-1 infer-B mulai di GPU bs=32 attempt=0
+932.157 pid=9304 worker-2 train-3 mulai di GPU bs=32 attempt=0
+932.164 pid=9304 worker-0 infer-A selesai status=ok
+932.419 pid=9304 worker-0 train-4 mulai di GPU bs=32 attempt=0
+932.424 pid=9304 worker-1 infer-B selesai status=ok
+935.285 pid=9304 worker-2 train-3 selesai status=ok
+935.736 pid=9304 worker-0 train-4 selesai status=ok

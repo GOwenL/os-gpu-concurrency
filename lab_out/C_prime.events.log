@@ -1,0 +1,14 @@
+841.805 pid=8173 MainThread infer-A mulai di GPU bs=64 attempt=0
+844.843 pid=8173 MainThread infer-A selesai status=ok
+844.888 pid=8173 MainThread infer-A-dup mulai di GPU bs=64 attempt=0
+845.723 pid=8173 MainThread infer-A-dup selesai status=ok
+845.767 pid=8173 MainThread train-1 mulai di GPU bs=64 attempt=0
+849.372 pid=8173 MainThread train-1 selesai status=ok
+849.418 pid=8173 MainThread train-2 mulai di GPU bs=64 attempt=0
+853.020 pid=8173 MainThread train-2 selesai status=ok
+853.064 pid=8173 MainThread infer-B mulai di GPU bs=64 attempt=0
+853.953 pid=8173 MainThread infer-B selesai status=ok
+854.019 pid=8173 MainThread train-3 mulai di GPU bs=64 attempt=0
+857.741 pid=8173 MainThread train-3 selesai status=ok
+857.787 pid=8173 MainThread train-4 mulai di GPU bs=64 attempt=0
+861.379 pid=8173 MainThread train-4 selesai status=ok
